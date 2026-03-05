@@ -1,0 +1,74 @@
+# =============================================
+# WordPress .gitignore — track custom code only
+# =============================================
+
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/index.php
+/license.txt
+/readme.html
+
+# Config (contains DB credentials!)
+wp-config.php
+
+# Uploads (media files — can be GBs)
+wp-content/uploads/
+
+# Third-party themes (not yours)
+wp-content/themes/astra/
+wp-content/themes/astra-child/
+wp-content/themes/babysitter-lite/
+wp-content/themes/fancy-shop/
+wp-content/themes/lalita/
+wp-content/themes/new-york-business/
+wp-content/themes/pushan/
+wp-content/themes/twentynineteen/
+wp-content/themes/twentyseventeen/
+wp-content/themes/twentytwenty/
+wp-content/themes/twentytwentyone/
+wp-content/themes/twentytwentythree/
+wp-content/themes/twentytwentytwo/
+
+# Third-party plugins (reinstall via plugin manager)
+wp-content/plugins/ajax-search-for-woocommerce/
+wp-content/plugins/akismet/
+wp-content/plugins/astra-addon/
+wp-content/plugins/astra-sites/
+wp-content/plugins/cartflows/
+wp-content/plugins/custom-fonts/
+wp-content/plugins/duplicate-wp-page-post/
+wp-content/plugins/elementor/
+wp-content/plugins/elementor-pro/
+wp-content/plugins/facebook-for-woocommerce/
+wp-content/plugins/header-footer-elementor/
+wp-content/plugins/kliken-marketing-for-google/
+wp-content/plugins/mabel-wheel-of-fortune/
+wp-content/plugins/mailchimp-for-woocommerce/
+wp-content/plugins/shortcoder/
+wp-content/plugins/simply-static/
+wp-content/plugins/static-html-output-plugin/
+wp-content/plugins/ultimate-member/
+wp-content/plugins/use-any-font/
+wp-content/plugins/woo-cart-abandonment-recovery/
+wp-content/plugins/woocommerce/
+wp-content/plugins/woocommerce-mercadopago/
+wp-content/plugins/wpforms-lite/
+wp-content/plugins/yith-woocommerce-popup/
+
+# Languages / translation files (downloaded automatically by WP)
+wp-content/languages/
+
+# WordPress cache & temp files
+wp-content/cache/
+wp-content/upgrade/
+wp-content/wof-log.txt
+
+# Environment & secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
